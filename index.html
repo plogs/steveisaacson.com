@@ -23,6 +23,11 @@ img {
   height: auto;
 }
 
+/* Portrait: 20% of the page on wide screens, never narrower than 12em (about half a phone screen) */
+img.portrait {
+  min-width: 12em;
+}
+
 .book {
     display: flex;
     flex-wrap: wrap;
@@ -59,7 +64,7 @@ img {
 
 
 <div style='text-align: center;'>
-<img src="local_images/pencil.png" alt='Steve Isaacson' />
+<img class="portrait" src="local_images/pencil.png" alt='Steve Isaacson' />
 <p><a href="mailto:steve@steveisaacson.com" itemprop="email">steve@steveisaacson.com</a></p>
 </div>
 
